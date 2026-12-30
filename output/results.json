@@ -1,0 +1,12 @@
+{
+  "fixed": {
+    "questions": 40,
+    "recall_at_5": 1.0,
+    "misses": []
+  },
+  "structured": {
+    "questions": 40,
+    "recall_at_5": 1.0,
+    "misses": []
+  }
+}
