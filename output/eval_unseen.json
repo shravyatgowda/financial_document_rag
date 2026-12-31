@@ -1,0 +1,29 @@
+{
+  "baseline_no_filter": {
+    "n_questions": 31,
+    "recall_at_1": 0.2581,
+    "recall_at_3": 0.5161,
+    "answer_hit_rate": 0.2581,
+    "latency_ms_mean": 1.19,
+    "latency_ms_p50": 1.0,
+    "latency_ms_p95": 1.4
+  },
+  "metadata_filter": {
+    "n_questions": 31,
+    "recall_at_1": 0.2581,
+    "recall_at_3": 0.5161,
+    "answer_hit_rate": 0.2581,
+    "latency_ms_mean": 1.27,
+    "latency_ms_p50": 1.24,
+    "latency_ms_p95": 1.46
+  },
+  "metadata_filter_plus_query_expansion": {
+    "n_questions": 31,
+    "recall_at_1": 0.3548,
+    "recall_at_3": 0.6129,
+    "answer_hit_rate": 0.3226,
+    "latency_ms_mean": 1.44,
+    "latency_ms_p50": 1.55,
+    "latency_ms_p95": 1.65
+  }
+}
